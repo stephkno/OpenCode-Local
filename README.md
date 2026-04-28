@@ -1,3 +1,12 @@
+# OpenCode-Local
+
+> A fork of [OpenCode](https://github.com/anomalyco/opencode) optimized for local LLM inference via llama.cpp.
+
+## Changes from upstream
+- Fixed prompt loop exit condition using `parentID` instead of unreliable ID string comparison ([#17010](https://github.com/anomalyco/opencode/pull/17010))
+- Removed dynamic directory listing from system prompt to improve KV cache stability
+- Removed verbose examples from system prompt to reduce token overhead
+
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
