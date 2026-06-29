@@ -7,6 +7,15 @@
 - Removed dynamic directory listing from system prompt to improve KV cache stability
 - Removed verbose examples from system prompt to reduce token overhead
 
+## Installation (Linux)
+```
+git checkout dev
+bun install
+cd packages/opencode
+bun run build
+sudo cp dist/opencode-linux-x64/bin/opencode /usr/local/bin/opencode
+```
+
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
